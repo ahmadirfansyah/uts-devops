@@ -18,5 +18,7 @@ jobs:
     - name: Build Docker Image
       run: docker build -t uts-devops-php .
 
-    - name: Testing PHP File
-      run: test -f index.php
+    - name: Unit Test PHP App
+      run: |
+        grep "UTS DevOps" index.php
+        grep "Deploy menggunakan Docker" index.php
